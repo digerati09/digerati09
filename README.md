@@ -135,18 +135,11 @@ AI 음성 통화와 대화 분석을 통해 부모님의 안부를 확인하고
 - Clean Architecture
 - REST API & Authentication
 - Mobile Application Testing
-- Android & iOS Deployment
 
 ## Contact
 
 [![Gmail](https://img.shields.io/badge/ijaeyong4321@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ijaeyong4321@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Notion_Portfolio-000000?style=for-the-badge&logo=notion&logoColor=white)](https://app.notion.com/p/Flutter-ddb30ee6da23826d87b3014aac3b276d?source=copy_link)
 [![GitHub](https://img.shields.io/badge/digerati09-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/digerati09)
-
----
-
-<div align="center">
-
-**Build Better Experiences, One App at a Time.**
 
 </div>
