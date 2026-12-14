@@ -117,7 +117,7 @@ AI 음성 통화와 대화 분석을 통해 부모님의 안부를 확인하고
 
 | Date | Competition | Award |
 | --- | --- | --- |
-| 2025.07 | 해커톤 - Phishing Defense | **최우수상** |
+| 2026.07 | 해커톤 - Phishing Defense | **최우수상** |
 
 ## Contact
 
