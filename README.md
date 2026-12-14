@@ -1,4 +1,3 @@
-
 # 이재용 | Flutter Developer
 
 > 사용자에게 가치 있는 서비스를 제공하는 개발자
@@ -119,22 +118,6 @@ AI 음성 통화와 대화 분석을 통해 부모님의 안부를 확인하고
 | Date | Competition | Award |
 | --- | --- | --- |
 | 2025.07 | 해커톤 - Phishing Defense | **최우수상** |
-
-## Development Principles
-
-- 사용자 경험을 우선으로 고려합니다.
-- 유지보수성과 확장성을 고려하여 코드를 작성합니다.
-- 명확한 책임 분리와 일관된 상태 관리를 지향합니다.
-- 문제의 근본적인 원인을 분석하고 해결합니다.
-- 팀원과의 소통 및 협업을 중요하게 생각합니다.
-
-## Currently Learning
-
-- Flutter & Dart
-- Riverpod State Management
-- Clean Architecture
-- REST API & Authentication
-- Mobile Application Testing
 
 ## Contact
 
