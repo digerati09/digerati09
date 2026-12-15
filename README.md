@@ -3,7 +3,7 @@
 
 사용자 경험과 코드의 유지보수성을 고민하는 모바일 앱 개발자입니다.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=notion&logoColor=white)](https://app.notion.com/p/Flutter-ddb30ee6da23826d87b3014aac3b276d?source=copy_link)
+[![Portfolio](https://img.shields.io/badge/Portfolio-181717?style=flat-square&logo=notion&logoColor=white)](https://app.notion.com/p/ddb30ee6da23826d87b3014aac3b276d)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ijaeyong4321@gmail.com)
 
 ## About Me
@@ -55,6 +55,8 @@ Flutter와 Dart를 기반으로 Android 및 iOS 애플리케이션을 개발하�
 ![Team](https://img.shields.io/badge/Team-2_Members-555555?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-In_Development-2563EB?style=flat-square)
 
+**Period** — 2026.12 ~ Present
+
 **Tech Stack** — Flutter, Dart, Riverpod, REST API
 
 **주요 담당 업무**
@@ -72,7 +74,9 @@ Flutter와 Dart를 기반으로 Android 및 iOS 애플리케이션을 개발하�
 - 서버 데이터와 클라이언트 상태의 일관성 확보
 - 프로젝트 탐색부터 지원까지의 사용자 경험 개선
 
-[Organization](https://github.com/DevLink-KR)
+**Project Links**
+
+[![Organization](https://img.shields.io/badge/GitHub_Organization-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/DevLink-KR)
 
 ### AI방글이
 
@@ -81,23 +85,39 @@ Flutter와 Dart를 기반으로 Android 및 iOS 애플리케이션을 개발하�
 AI 음성 통화와 대화 분석을 통해 부모님의 안부를 확인하고 보호자에게 관련 정보를 전달하는 모바일 서비스입니다.
 
 ![Role](https://img.shields.io/badge/Role-Flutter_Developer-181717?style=flat-square)
+![Team](https://img.shields.io/badge/Team-5_Members-555555?style=flat-square)
 ![Platform](https://img.shields.io/badge/Platform-Android%20%2F%20iOS-555555?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Released-238636?style=flat-square)
 
-**Tech Stack** — Flutter, Dart, REST API
+**Period** — 2026.08.19 ~ Present
+
+**Tech Stack** — Flutter, Dart, REST API, Firebase Authentication, FCM
 
 **주요 담당 업무**
 
 - Flutter 기반 Android 및 iOS 애플리케이션 개발
 - REST API 및 사용자 인증 기능 연동
-- 음성 통화 화면과 사용자 인터랙션 개선
+- 보호자 앱의 통화 일정 및 목소리 설정 기능 개발
+- 부모님별 일간·주간 돌봄 리포트 연동
+- FCM 기반 푸시 알림 및 화면 이동 기능 구현
 - iOS 환경 테스트 및 플랫폼별 오류 분석
-- 서버 응답과 클라이언트 상태 간 연동 문제 분석
+- 실기기 검증 및 앱스토어 심사 대응
 
 **Technical Challenges**
 
+- 서버 일정 객체의 시간 형식 변환 및 기존 데이터 호환성 개선
+- 필수 정보가 누락된 푸시 알림의 예외 처리 및 화면 이동 개선
+- 로그아웃 시 공유 데이터 및 사용자 세션 초기화 문제 개선
 - 서버 응답 예외와 통화 상태 전환을 분석하여 마이크 활성화 오류의 원인 파악
-- iOS 시뮬레이터의 한글 IME 입력 문제 분석 및 테스트 방식 개선
-- HTTP 401 및 403 응답을 기반으로 인증 토큰과 API 접근 권한 문제 분석
+
+**Project Links**
+
+[![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.kraft.banggeul)
+[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/kr/app/id6809143827)
+[![Portfolio](https://img.shields.io/badge/Project_Details-181717?style=flat-square&logo=notion&logoColor=white)](https://app.notion.com/p/ddb30ee6da23826d87b3014aac3b276d#639d0921328846d7a6a7fc634997d622)
+[![Demo](https://img.shields.io/badge/90s_Demo-555555?style=flat-square&logo=notion&logoColor=white)](https://app.notion.com/p/ddb30ee6da23826d87b3014aac3b276d#41a30ee6da238165b581d69aea4aeabb)
+
+> Flutter Repository — Private
 
 ### Phishing Defense
 
@@ -107,7 +127,10 @@ AI 음성 통화와 대화 분석을 통해 부모님의 안부를 확인하고 
 
 ![Role](https://img.shields.io/badge/Role-Frontend%20%2F%20Design-181717?style=flat-square)
 ![Team](https://img.shields.io/badge/Team-5_Members-555555?style=flat-square)
-![Award](https://img.shields.io/badge/Award-Grand_Prize-D4A017?style=flat-square)
+![Award](https://img.shields.io/badge/Award-최우수상-D4A017?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Completed-238636?style=flat-square)
+
+**Period** — 2026.07.13 ~ 2026.07.14
 
 **Tech Stack** — Flutter, Dart, Figma, REST API
 
@@ -116,18 +139,30 @@ AI 음성 통화와 대화 분석을 통해 부모님의 안부를 확인하고 
 - 서비스 UI/UX 설계 및 프로토타입 제작
 - Flutter 기반 모바일 애플리케이션 개발
 - 사용자 인증 및 REST API 연동
-- 시나리오 기반 피싱 교육 기능 구현
-- 증거 수집 및 힌트 기능 관련 API 연동
+- AI 채팅 및 중복 메시지 전송 방지 기능 구현
+- 메시지 증거 저장 및 중복 선택 방지 기능 개발
+- 음성 녹음 및 AI 응답 재생 기능 연동
+
+**Technical Challenges**
+
+- 앱 재실행 시 훈련 진행도 및 경험치 초기화 문제 개선
+- 서버 점수와 별점 간 불일치 문제 개선
+- 인증 토큰 만료 시 세션 갱신 및 API 재요청 처리
 
 **Achievement**
 
-해커톤 최우수상 수상
+2026 SWgo 해커톤 프로그램 최우수상 수상
+
+**Project Links**
+
+[![GitHub](https://img.shields.io/badge/Flutter_Repository-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/2026-gbsw-W/Phishing-Defense/tree/main/mobile)
+[![Portfolio](https://img.shields.io/badge/Project_Details-181717?style=flat-square&logo=notion&logoColor=white)](https://app.notion.com/p/ddb30ee6da23826d87b3014aac3b276d#43630ee6da2381e1bec4eecafb5f8f9f)
 
 ## Awards
 
-| Competition | Project | Award |
-| :--- | :--- | :--- |
-| 해커톤 | Phishing Defense | **최우수상** |
+| Date | Competition | Project | Award |
+| :--- | :--- | :--- | :--- |
+| 2026.07 | 2026 SWgo 해커톤 프로그램 | Phishing Defense | **최우수상** |
 
 ## Engineering Principles
 
