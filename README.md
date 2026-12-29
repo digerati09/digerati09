@@ -49,7 +49,6 @@ Flutter 기반 모바일 앱 개발자로, 정식 서비스 출시 및 SWgo 해�
 | :--- | :--- | :--- |
 | [AI방글이](#ai방글이) | Flutter Developer | **정식 출시** |
 | [Phishing Defense](#phishing-defense) | Flutter Developer / UI/UX Designer | **해커톤 최우수상** |
-| [DevLink](#devlink) | PO / Flutter Developer | **테스트 62개 통과** |
 
 ### AI방글이
 
@@ -104,44 +103,6 @@ AI와의 대화 및 증거 수집을 통해 피싱 대응 방법을 학습하는
 - **진행도 초기화:** 서버 프로필 및 통계에서 훈련 진행도를 다시 조회하도록 개선했습니다. **앱 재실행 후 170 XP 및 완료 1회 유지 확인.**
 - **별점 불일치:** 서버 점수와 별점의 불일치를 해결하기 위해 표시 기준을 통일했습니다. **84점 입력 시 별 3개 표시 확인.**
 - **인증 만료:** 만료 토큰에 대한 401/403 응답 처리와 세션 갱신 및 API 재요청 로직을 개선했습니다. **로그인·세션 위젯 테스트 7개 통과.**
-
-### DevLink
-
-개발자의 기술 스택과 희망 역할을 기반으로 프로젝트 및 팀원을 추천하는 매칭 플랫폼입니다.
-
-**2026.12.07 ~ 현재** · PO / Flutter Developer · 2인 팀 · 개발 중
-
-[![DevLink Flutter 프론트엔드 저장소](https://img.shields.io/badge/Flutter_Repository-334155?style=flat-square&logo=github&logoColor=white)](https://github.com/DevLink-KR/DevLink-FE)
-[![DevLink GitHub Organization](https://img.shields.io/badge/Organization-334155?style=flat-square&logo=github&logoColor=white)](https://github.com/DevLink-KR)
-
-**기술 스택:** Flutter, Dart, Firebase Authentication, REST API, setState, ChangeNotifier, SharedPreferences
-
-**담당 기능**
-
-- 서비스 기획, UI/UX 설계 및 Feature-first 아키텍처 적용
-- Firebase 사용자 인증 및 세션 복구
-- 프로젝트 모집·검색·추천 및 지원 API 연동
-- 지원 내역 조회 및 승인·거절 기능
-- 계정별 관심 프로젝트 로컬 저장
-
-**트러블슈팅 및 검증**
-
-- **모집 상태 불일치:** 최신 모집 상태를 다시 조회하여 지원 가능 여부를 동기화했습니다.
-- **비동기 응답 충돌:** 이전 요청의 응답이 현재 화면 상태를 덮어쓰지 않도록 처리했습니다.
-- **API 오류 처리:** 요청 실패 시 입력 데이터를 보존하고 오류를 안내하도록 구현했습니다.
-- **반응형 UI:** 320px 및 1024px 화면의 글자 확대와 소형 화면의 키보드 대응을 위젯 테스트로 검증했습니다.
-
-**테스트 및 코드 품질**
-
-![DevLink 로컬 테스트 62개 통과](https://img.shields.io/badge/Tests-62%20Passed-238636?style=flat-square)
-![DevLink 정적 분석 문제 0개](https://img.shields.io/badge/Analysis-No%20Issues-238636?style=flat-square)
-![DevLink 포맷 검사 통과](https://img.shields.io/badge/Format-53%20Files%20Passed-238636?style=flat-square)
-
-*macOS 로컬 개발 환경 · main 브랜치 작업 트리 · 2026.12.15 검증 기록 확인*
-
-로컬 자동화 테스트 결과이며, 정확한 커밋 SHA는 미기록 상태입니다.
-
-**향후 개발 계획:** 실제 백엔드 통합 테스트, Android·iOS 실기기 검증 및 정식 배포
 
 ## Awards
 
